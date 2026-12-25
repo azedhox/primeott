@@ -1,6 +1,6 @@
 {
-  "min_version_code": 19,
-  "latest_version_name": "2.7.0",
-  "apk_url": "https://github.com/azedhox/primeott/releases/download/v2.7.0/PrimeTV.OTT.apk",
-  "release_notes": "New Future , More Stability"
+  "min_version_code": 20,
+  "latest_version_name": "2.7.1",
+  "apk_url": "https://github.com/azedhox/primeott/releases/download/v2.7.1/PrimeTV.OTT.apk",
+  "release_notes": "Fix some issues , More stability"
 }
